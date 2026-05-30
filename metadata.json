@@ -1,0 +1,6 @@
+{
+  "name": "Legacy Villa Lonavala",
+  "description": "Premium 7-bedroom private luxury villa rental with pool and scenic valley views in Lonavala, Maharashtra, India. Perfect for families, group getaways, and celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
